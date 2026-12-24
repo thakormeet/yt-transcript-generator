@@ -12,7 +12,11 @@ A small command-line tool that downloads the transcript of any YouTube video and
 - Lists every available transcript language (`--list-langs`)
 - Clear error messages for disabled subtitles, private videos and missing languages
 
-## Setup
+## 🧩 Chrome extension (no terminal needed)
+
+Prefer clicking to typing commands? The [`extension/`](extension/) folder is a Chrome extension. It adds a **📝 Transcript** button to every YouTube video, where you can search the transcript, click a line to jump to it, copy it, or download it as TXT, Markdown or SRT. See [extension/README.md](extension/README.md) for the 2-minute install.
+
+## Command-line setup
 
 ```bash
 git clone https://github.com/thakormeet/yt-transcript-generator.git
